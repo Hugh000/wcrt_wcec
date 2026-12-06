@@ -1,0 +1,84 @@
+[basic.TCCFG.mb_clean_compressed]
+Number of nodes:	 113
+Largest node cost (cycles):	 24
+Total cost of all nodes (cycles):	 1243
+WCRT (cycles):	 771.0
+Nodes in the critical path: 66
+
+[channelProtocol.TCCFG.mb_clean_compressed]
+Number of nodes:	 174
+Largest node cost (cycles):	 22
+Total cost of all nodes (cycles):	 1981
+WCRT (cycles):	 1071.0
+Nodes in the critical path: 98
+
+[ConvBeltModel.TCCFG.mb_clean_compressed]
+Number of nodes:	 212
+Largest node cost (cycles):	 25
+Total cost of all nodes (cycles):	 2233
+WCRT (cycles):	 1101.0
+Nodes in the critical path: 107
+
+[CruiseControlIEEE.TCCFG.mb_clean_compressed]
+Number of nodes:	 551
+Largest node cost (cycles):	 25
+Total cost of all nodes (cycles):	 5862
+WCRT (cycles):	 2915.0
+Nodes in the critical path: 258
+
+[DrillStation.TCCFG.mb_clean_compressed]
+Number of nodes:	 256
+Largest node cost (cycles):	 25
+Total cost of all nodes (cycles):	 2723
+WCRT (cycles):	 1601.0
+Nodes in the critical path: 121
+
+[flasher4.TCCFG.mb_clean_compressed]
+Number of nodes:	 243
+Largest node cost (cycles):	 25
+Total cost of all nodes (cycles):	 2704
+WCRT (cycles):	 949.0
+Nodes in the critical path: 94
+
+[ProducerConsumer.TCCFG.mb_clean_compressed]
+Number of nodes:	 118
+Largest node cost (cycles):	 22
+Total cost of all nodes (cycles):	 1451
+WCRT (cycles):	 703.0
+Nodes in the critical path: 51
+
+[Smokers.TCCFG.mb_clean_compressed]
+Number of nodes:	 252
+Largest node cost (cycles):	 22
+Total cost of all nodes (cycles):	 3343
+WCRT (cycles):	 1222.0
+Nodes in the critical path: 97
+
+[synchronizer.TCCFG.mb_clean_compressed]
+Number of nodes:	 114
+Largest node cost (cycles):	 22
+Total cost of all nodes (cycles):	 1388
+WCRT (cycles):	 517.0
+Nodes in the critical path: 42
+
+[Synthetic3.TCCFG.mb_clean_compressed]
+Number of nodes:	 619
+Largest node cost (cycles):	 22
+Total cost of all nodes (cycles):	 7702
+WCRT (cycles):	 2854.0
+Nodes in the critical path: 223
+
+[Synthetic4.TCCFG.mb_clean_compressed]
+Number of nodes:	 597
+Largest node cost (cycles):	 22
+Total cost of all nodes (cycles):	 7479
+WCRT (cycles):	 2622.0
+Nodes in the critical path: 202
+
+[x2y2.TCCFG.mb_clean_compressed]
+Number of nodes:	 248
+Largest node cost (cycles):	 22
+Total cost of all nodes (cycles):	 2902
+WCRT (cycles):	 2249.0
+Nodes in the critical path: 187
+

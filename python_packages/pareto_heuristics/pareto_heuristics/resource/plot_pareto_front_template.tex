@@ -1,0 +1,32 @@
+\documentclass[tikz]{standalone}
+\usepackage{pgfplots}
+\usepackage{upgreek}
+\pagestyle{empty}
+
+\begin{document}
+\IfStandalone{}{
+    \tikzsetnextfilename{$$FILENAME$$}
+    \tikzsetexternalprefix{./output/}
+}
+\begin{tikzpicture}
+    \begin{axis}[%
+        width=$$WIDTH$$,%
+        height=$$HEIGHT$$,%
+        legend cell align={left},%
+        legend style={draw=white!80.0!black},%
+        tick align=outside,%
+        tick pos=left,%
+        axis lines=left,%
+        separate axis lines,%
+        xmin=$$X_MIN$$, xmax=$$X_MAX$$,%
+        ymin=$$Y_MIN$$, ymax=$$Y_MAX$$,%
+        xlabel={Execution Time~($\upmu$s)},%
+        ylabel={Energy Consumption~($\upmu$J)},%
+        clip mode=individual,%Draw marker on the same layer of line. Otherwise markers will cover the Pareto front staircase line.
+    ]
+
+$$PLOT$$
+
+    \end{axis}
+\end{tikzpicture}
+\end{document}
