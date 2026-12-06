@@ -1,0 +1,52 @@
+\documentclass{article}
+\usepackage{standalone}  % Trim standalone environment when importing.
+\usepackage{caption} % `'captionof` command
+\usepackage{pgfplots} % Draw 2-D scatter figures
+\usepackage{tikz}    % Drawing figures
+\usepackage{upgreek}
+\usetikzlibrary{external}
+\newcommand{\showfig}[1]{
+\begin{center}%
+    \input{#1.tex}%
+    \captionof{figure}{#1}%
+\end{center}%
+}
+% Externalise tikz file if shell-escape is enabled
+% (Compile each tikz figure into a PDF)
+\makeatletter
+\ifcase\pdf@shellescape
+    \message{No shell escape}
+    \or
+    \message{Unrestricted shell escape}
+    \tikzexternalize
+    % Uncomment if needed. Force regenerating all figures.
+    % \tikzset{external/force remake}
+    \or
+    \message{Restricted shell escape}\fi
+\makeatother
+
+\begin{document}
+    \showfig{\detokenize{ConvBeltModel.size_large_to_small}}
+    \showfig{\detokenize{ConvBeltModel.unified}}
+    \showfig{\detokenize{CruiseControlIEEE.size_large_to_small}}
+    \showfig{\detokenize{CruiseControlIEEE.unified}}
+    \showfig{\detokenize{DrillStation.size_large_to_small}}
+    \showfig{\detokenize{DrillStation.unified}}
+    \showfig{\detokenize{ProducerConsumer.size_large_to_small}}
+    \showfig{\detokenize{ProducerConsumer.unified}}
+    \showfig{\detokenize{Smokers.size_large_to_small}}
+    \showfig{\detokenize{Smokers.unified}}
+    \showfig{\detokenize{Synthetic3.size_large_to_small}}
+    \showfig{\detokenize{Synthetic3.unified}}
+    \showfig{\detokenize{Synthetic4.size_large_to_small}}
+    \showfig{\detokenize{Synthetic4.unified}}
+    \showfig{\detokenize{basic.size_large_to_small}}
+    \showfig{\detokenize{basic.unified}}
+    \showfig{\detokenize{channelProtocol.size_large_to_small}}
+    \showfig{\detokenize{channelProtocol.unified}}
+    \showfig{\detokenize{flasher4.size_large_to_small}}
+    \showfig{\detokenize{flasher4.unified}}
+    \showfig{\detokenize{synchronizer.size_large_to_small}}
+    \showfig{\detokenize{synchronizer.unified}}
+\end{document}
+

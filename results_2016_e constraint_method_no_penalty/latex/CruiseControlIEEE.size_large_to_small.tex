@@ -1,0 +1,80 @@
+\documentclass[tikz]{standalone}
+\usepackage{pgfplots}
+\usepackage{upgreek}
+\pagestyle{empty}
+
+\begin{document}
+\IfStandalone{}{
+    \tikzsetnextfilename{CruiseControlIEEE.exe}
+    \tikzsetexternalprefix{./output/}
+}
+\begin{tikzpicture}
+    \begin{axis}[%
+        width=6.95cm,%
+        height=5.25cm,%
+        legend cell align={left},%pareto_heuristics.
+        legend style={draw=white!80.0!black},%
+        tick align=outside,%
+        tick pos=left,%pareto_heuristics.
+        axis lines=left,%
+        separate axis lines,%
+        xmin=1.9780357142857143, xmax=8.745000000000001,%
+        ymin=471.9272930742858, ymax=1487.2247913599942,%
+        xlabel={Execution Time~($\upmu$s)},%
+        ylabel={Energy Consumption~($\upmu$J)},%
+        clip mode=individual,%Draw marker on the same layer of line. Otherwise markers will cover the Pareto front staircase line.
+    ]
+    \addplot [only marks, draw opacity=0, fill={red!60!white} , mark=*, mark size={{0.25mm}}] coordinates{%
+        (2.0821428571428573,1416.4045631999945)
+        (2.7761904761904734,1047.7625362285694)
+        (4.164285714285715,738.7176342857147)
+        (8.32857142857143,496.7655716571429)
+    };
+    \addlegendentry{Single freq}
+
+    \addplot [only marks, draw opacity=0, fill={green!60!white},  mark=*, mark size={{0.25mm}}] coordinates{%
+        (2.7057142857142824,1087.851566262855)
+        (2.7702380952380925,1050.9241316571408)
+        (3.3266666666666684,940.6729050514291)
+        (3.9538095238095248,790.3488065828578)
+        (4.152380952380953,741.3681051428575)
+        (4.578571428571419,720.7061085257163)
+        (5.194285714285708,684.6124624457153)
+        (5.811428571428569,656.2256338285723)
+        (6.442857142857144,616.7942421942853)
+        (7.0614285714285785,579.3529823999996)
+        (7.698571428571433,542.4169042285715)
+    };
+    \addlegendentry{Double Freq}
+
+    \addplot [only marks, draw opacity=0, fill={yellow!60!white} , mark=*, mark size={{0.25mm}}] coordinates{%
+        (3.3266666666666684,1034.8227587657125)
+        (4.578571428571419,737.140588251429)
+        (4.578571428571419,736.6425737142862)
+        (4.578571428571419,736.6425737142862)
+    };
+    \addlegendentry{Failed schemes}
+
+    \draw[blue]
+        (axis cs: 2.0821428571428573,1416.4045631999945) -|
+        (axis cs: 2.7057142857142824,1087.851566262855) -|
+        (axis cs: 2.7702380952380925,1050.9241316571408) -|
+        (axis cs: 2.7761904761904734,1047.7625362285694) -|
+        (axis cs: 3.3266666666666684,1034.8227587657125) -|
+        (axis cs: 3.3266666666666684,940.6729050514291) -|
+        (axis cs: 3.9538095238095248,790.3488065828578) -|
+        (axis cs: 4.152380952380953,741.3681051428575) -|
+        (axis cs: 4.164285714285715,738.7176342857147) -|
+        (axis cs: 4.578571428571419,737.140588251429) -|
+        (axis cs: 4.578571428571419,736.6425737142862) -|
+        (axis cs: 4.578571428571419,736.6425737142862) -|
+        (axis cs: 4.578571428571419,720.7061085257163) -|
+        (axis cs: 5.194285714285708,684.6124624457153) -|
+        (axis cs: 5.811428571428569,656.2256338285723) -|
+        (axis cs: 6.442857142857144,616.7942421942853) -|
+        (axis cs: 7.0614285714285785,579.3529823999996) -|
+        (axis cs: 7.698571428571433,542.4169042285715) -|
+        (axis cs: 8.32857142857143,496.7655716571429);
+    \end{axis}
+\end{tikzpicture}
+\end{document}

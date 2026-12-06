@@ -1,0 +1,1056 @@
+[ConvBeltModel]
+    Number of nodes: 212
+    Number of paths: 34359738368
+    p_crit (clock cycles): 1101.0
+    nb(p_crit): 101
+    ----- exe -----
+        Analysis time: 8.357240200042725
+        ILP solved: 811
+        Total number of schemes: 1204
+        Non-dominated computed schemes: 614
+        Dominated computed schemes: 590
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 600
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 614
+        Dominated ideal schemes: 590
+        Number of success: 614
+        Number of misses: 1
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 589
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 8.168400049209595
+        ILP solved: 807
+        Total number of schemes: 1204
+        Non-dominated computed schemes: 614
+        Dominated computed schemes: 590
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 600
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 614
+        Dominated ideal schemes: 590
+        Number of success: 614
+        Number of misses: 1
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 589
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 8.219921827316284
+        ILP solved: 824
+        Total number of schemes: 1204
+        Non-dominated computed schemes: 614
+        Dominated computed schemes: 590
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 600
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 614
+        Dominated ideal schemes: 590
+        Number of success: 614
+        Number of misses: 1
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 589
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 8.164875268936157
+        ILP solved: 791
+        Total number of schemes: 1204
+        Non-dominated computed schemes: 614
+        Dominated computed schemes: 590
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 600
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 614
+        Dominated ideal schemes: 590
+        Number of success: 614
+        Number of misses: 1
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 589
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 8.416539669036865
+        ILP solved: 837
+        Total number of schemes: 1204
+        Non-dominated computed schemes: 614
+        Dominated computed schemes: 590
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 600
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 614
+        Dominated ideal schemes: 590
+        Number of success: 614
+        Number of misses: 1
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 589
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 1204
+        Non-dominated computed schemes: 614
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 590
+        Non-dominated computed adjacent-freq schemes: 600
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 614
+        Dominated ideal schemes: 590
+        Ratio: 0.0
+
+[CruiseControlIEEE]
+    Number of nodes: 551
+    Number of paths: 2475880078570760549798248448
+    p_crit (clock cycles): 2915.0
+    nb(p_crit): 234
+    ----- exe -----
+        Analysis time: 60.6863489151001
+        ILP solved: 2643
+        Total number of schemes: 2800
+        Non-dominated computed schemes: 1412
+        Dominated computed schemes: 1388
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1398
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 1412
+        Dominated ideal schemes: 1388
+        Number of success: 1412
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1388
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 64.10929369926453
+        ILP solved: 2714
+        Total number of schemes: 2800
+        Non-dominated computed schemes: 1406
+        Dominated computed schemes: 1394
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1392
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 1412
+        Dominated ideal schemes: 1388
+        Number of success: 1406
+        Number of misses: 6
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1388
+        Ratio: 0.07911593311877234
+    ----- random -----
+        Analysis time: 68.60160303115845
+        ILP solved: 2643
+        Total number of schemes: 2800
+        Non-dominated computed schemes: 1410
+        Dominated computed schemes: 1390
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1396
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 1412
+        Dominated ideal schemes: 1388
+        Number of success: 1410
+        Number of misses: 2
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1388
+        Ratio: 0.016007380715127705
+    ----- size_large_to_small -----
+        Analysis time: 57.69155144691467
+        ILP solved: 2487
+        Total number of schemes: 2800
+        Non-dominated computed schemes: 1412
+        Dominated computed schemes: 1388
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1398
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 1412
+        Dominated ideal schemes: 1388
+        Number of success: 1412
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1388
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 64.41534304618835
+        ILP solved: 2773
+        Total number of schemes: 2800
+        Non-dominated computed schemes: 1406
+        Dominated computed schemes: 1394
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1392
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 1412
+        Dominated ideal schemes: 1388
+        Number of success: 1406
+        Number of misses: 6
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1388
+        Ratio: 0.07911593311877234
+    ----- unified -----
+        Total number of schemes: 2800
+        Non-dominated computed schemes: 1411
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 1389
+        Non-dominated computed adjacent-freq schemes: 1397
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 1412
+        Dominated ideal schemes: 1388
+        Ratio: 0.0
+
+[DrillStation]
+    Number of nodes: 256
+    Number of paths: 274877906944
+    p_crit (clock cycles): 1601.0
+    nb(p_crit): 107
+    ----- exe -----
+        Analysis time: 14.732168674468994
+        ILP solved: 1034
+        Total number of schemes: 1276
+        Non-dominated computed schemes: 650
+        Dominated computed schemes: 626
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 636
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 650
+        Dominated ideal schemes: 626
+        Number of success: 650
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 626
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 15.10418176651001
+        ILP solved: 1068
+        Total number of schemes: 1276
+        Non-dominated computed schemes: 650
+        Dominated computed schemes: 626
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 636
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 650
+        Dominated ideal schemes: 626
+        Number of success: 650
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 626
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 12.88572072982788
+        ILP solved: 1050
+        Total number of schemes: 1276
+        Non-dominated computed schemes: 650
+        Dominated computed schemes: 626
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 636
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 650
+        Dominated ideal schemes: 626
+        Number of success: 650
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 626
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 12.62194299697876
+        ILP solved: 1014
+        Total number of schemes: 1276
+        Non-dominated computed schemes: 650
+        Dominated computed schemes: 626
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 636
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 650
+        Dominated ideal schemes: 626
+        Number of success: 650
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 626
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 13.05296015739441
+        ILP solved: 1079
+        Total number of schemes: 1276
+        Non-dominated computed schemes: 650
+        Dominated computed schemes: 626
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 636
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 650
+        Dominated ideal schemes: 626
+        Number of success: 650
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 626
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 1276
+        Non-dominated computed schemes: 650
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 626
+        Non-dominated computed adjacent-freq schemes: 636
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 650
+        Dominated ideal schemes: 626
+        Ratio: 0.0
+
+[ProducerConsumer]
+    Number of nodes: 118
+    Number of paths: 32768
+    p_crit (clock cycles): 703.0
+    nb(p_crit): 49
+    ----- exe -----
+        Analysis time: 3.683403253555298
+        ILP solved: 504
+        Total number of schemes: 580
+        Non-dominated computed schemes: 294
+        Dominated computed schemes: 286
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 288
+        Non-dominated computed non-adjacent-freq schemes: 2
+        Non-dominated ideal schemes: 294
+        Dominated ideal schemes: 286
+        Number of success: 294
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 286
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 3.5589728355407715
+        ILP solved: 497
+        Total number of schemes: 580
+        Non-dominated computed schemes: 294
+        Dominated computed schemes: 286
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 288
+        Non-dominated computed non-adjacent-freq schemes: 2
+        Non-dominated ideal schemes: 294
+        Dominated ideal schemes: 286
+        Number of success: 294
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 286
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 3.5328898429870605
+        ILP solved: 495
+        Total number of schemes: 580
+        Non-dominated computed schemes: 294
+        Dominated computed schemes: 286
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 288
+        Non-dominated computed non-adjacent-freq schemes: 2
+        Non-dominated ideal schemes: 294
+        Dominated ideal schemes: 286
+        Number of success: 294
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 286
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 3.232846260070801
+        ILP solved: 452
+        Total number of schemes: 580
+        Non-dominated computed schemes: 294
+        Dominated computed schemes: 286
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 288
+        Non-dominated computed non-adjacent-freq schemes: 2
+        Non-dominated ideal schemes: 294
+        Dominated ideal schemes: 286
+        Number of success: 294
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 286
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 3.748584032058716
+        ILP solved: 519
+        Total number of schemes: 580
+        Non-dominated computed schemes: 294
+        Dominated computed schemes: 286
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 288
+        Non-dominated computed non-adjacent-freq schemes: 2
+        Non-dominated ideal schemes: 294
+        Dominated ideal schemes: 286
+        Number of success: 294
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 286
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 580
+        Non-dominated computed schemes: 294
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 286
+        Non-dominated computed adjacent-freq schemes: 288
+        Non-dominated computed non-adjacent-freq schemes: 2
+        Non-dominated ideal schemes: 294
+        Dominated ideal schemes: 286
+        Ratio: 0.0
+
+[Smokers]
+    Number of nodes: 252
+    Number of paths: 134217728
+    p_crit (clock cycles): 1222.0
+    nb(p_crit): 93
+    ----- exe -----
+        Analysis time: 7.037410497665405
+        ILP solved: 605
+        Total number of schemes: 1108
+        Non-dominated computed schemes: 559
+        Dominated computed schemes: 549
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 552
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 559
+        Dominated ideal schemes: 549
+        Number of success: 559
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 549
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 6.982184886932373
+        ILP solved: 603
+        Total number of schemes: 1108
+        Non-dominated computed schemes: 559
+        Dominated computed schemes: 549
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 552
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 559
+        Dominated ideal schemes: 549
+        Number of success: 559
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 549
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 6.8163533210754395
+        ILP solved: 601
+        Total number of schemes: 1108
+        Non-dominated computed schemes: 559
+        Dominated computed schemes: 549
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 552
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 559
+        Dominated ideal schemes: 549
+        Number of success: 559
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 549
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 6.839515447616577
+        ILP solved: 601
+        Total number of schemes: 1108
+        Non-dominated computed schemes: 559
+        Dominated computed schemes: 549
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 552
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 559
+        Dominated ideal schemes: 549
+        Number of success: 559
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 549
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 6.703909635543823
+        ILP solved: 598
+        Total number of schemes: 1108
+        Non-dominated computed schemes: 559
+        Dominated computed schemes: 549
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 552
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 559
+        Dominated ideal schemes: 549
+        Number of success: 559
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 549
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 1108
+        Non-dominated computed schemes: 558
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 550
+        Non-dominated computed adjacent-freq schemes: 551
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 559
+        Dominated ideal schemes: 549
+        Ratio: 0.0
+
+[Synthetic3]
+    Number of nodes: 619
+    Number of paths: 316912650057057350374175801344
+    p_crit (clock cycles): 2854.0
+    nb(p_crit): 219
+    ----- exe -----
+        Analysis time: 42.51004600524902
+        ILP solved: 1898
+        Total number of schemes: 2620
+        Non-dominated computed schemes: 1315
+        Dominated computed schemes: 1305
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1308
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1315
+        Dominated ideal schemes: 1305
+        Number of success: 1315
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1305
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 41.10960650444031
+        ILP solved: 1902
+        Total number of schemes: 2620
+        Non-dominated computed schemes: 1315
+        Dominated computed schemes: 1305
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1308
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1315
+        Dominated ideal schemes: 1305
+        Number of success: 1315
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1305
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 40.07263445854187
+        ILP solved: 1862
+        Total number of schemes: 2620
+        Non-dominated computed schemes: 1315
+        Dominated computed schemes: 1305
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1308
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1315
+        Dominated ideal schemes: 1305
+        Number of success: 1315
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1305
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 37.74350547790527
+        ILP solved: 1737
+        Total number of schemes: 2620
+        Non-dominated computed schemes: 1315
+        Dominated computed schemes: 1305
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1308
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1315
+        Dominated ideal schemes: 1305
+        Number of success: 1315
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1305
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 42.64871430397034
+        ILP solved: 1992
+        Total number of schemes: 2620
+        Non-dominated computed schemes: 1315
+        Dominated computed schemes: 1305
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1308
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1315
+        Dominated ideal schemes: 1305
+        Number of success: 1315
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1305
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 2620
+        Non-dominated computed schemes: 1311
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 1309
+        Non-dominated computed adjacent-freq schemes: 1304
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1315
+        Dominated ideal schemes: 1305
+        Ratio: 0.0
+
+[Synthetic4]
+    Number of nodes: 597
+    Number of paths: 9903520314283042199192993792
+    p_crit (clock cycles): 2622.0
+    nb(p_crit): 198
+    ----- exe -----
+        Analysis time: 55.54613423347473
+        ILP solved: 2736
+        Total number of schemes: 2368
+        Non-dominated computed schemes: 1189
+        Dominated computed schemes: 1179
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1182
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1189
+        Dominated ideal schemes: 1179
+        Number of success: 1189
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1179
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 56.97276449203491
+        ILP solved: 2821
+        Total number of schemes: 2368
+        Non-dominated computed schemes: 1189
+        Dominated computed schemes: 1179
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1182
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1189
+        Dominated ideal schemes: 1179
+        Number of success: 1189
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1179
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 55.49322175979614
+        ILP solved: 2751
+        Total number of schemes: 2368
+        Non-dominated computed schemes: 1189
+        Dominated computed schemes: 1179
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1182
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1189
+        Dominated ideal schemes: 1179
+        Number of success: 1189
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1179
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 50.34003567695618
+        ILP solved: 2483
+        Total number of schemes: 2368
+        Non-dominated computed schemes: 1189
+        Dominated computed schemes: 1179
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1182
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1189
+        Dominated ideal schemes: 1179
+        Number of success: 1189
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1179
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 57.04131078720093
+        ILP solved: 2830
+        Total number of schemes: 2368
+        Non-dominated computed schemes: 1189
+        Dominated computed schemes: 1179
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 1182
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1189
+        Dominated ideal schemes: 1179
+        Number of success: 1189
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 1179
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 2368
+        Non-dominated computed schemes: 1189
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 1179
+        Non-dominated computed adjacent-freq schemes: 1182
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 1189
+        Dominated ideal schemes: 1179
+        Ratio: 0.0
+
+[basic]
+    Number of nodes: 113
+    Number of paths: 65536
+    p_crit (clock cycles): 771.0
+    nb(p_crit): 60
+    ----- exe -----
+        Analysis time: 3.997298002243042
+        ILP solved: 580
+        Total number of schemes: 712
+        Non-dominated computed schemes: 368
+        Dominated computed schemes: 344
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 354
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 368
+        Dominated ideal schemes: 344
+        Number of success: 368
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 344
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 4.132570743560791
+        ILP solved: 603
+        Total number of schemes: 712
+        Non-dominated computed schemes: 368
+        Dominated computed schemes: 344
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 354
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 368
+        Dominated ideal schemes: 344
+        Number of success: 368
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 344
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 4.171627998352051
+        ILP solved: 595
+        Total number of schemes: 712
+        Non-dominated computed schemes: 368
+        Dominated computed schemes: 344
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 354
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 368
+        Dominated ideal schemes: 344
+        Number of success: 368
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 344
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 3.946560859680176
+        ILP solved: 571
+        Total number of schemes: 712
+        Non-dominated computed schemes: 368
+        Dominated computed schemes: 344
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 354
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 368
+        Dominated ideal schemes: 344
+        Number of success: 368
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 344
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 4.140188455581665
+        ILP solved: 607
+        Total number of schemes: 712
+        Non-dominated computed schemes: 368
+        Dominated computed schemes: 344
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 354
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 368
+        Dominated ideal schemes: 344
+        Number of success: 368
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 344
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 712
+        Non-dominated computed schemes: 368
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 344
+        Non-dominated computed adjacent-freq schemes: 354
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 368
+        Dominated ideal schemes: 344
+        Ratio: 0.0
+
+[channelProtocol]
+    Number of nodes: 174
+    Number of paths: 134217728
+    p_crit (clock cycles): 1071.0
+    nb(p_crit): 92
+    ----- exe -----
+        Analysis time: 8.832748651504517
+        ILP solved: 878
+        Total number of schemes: 1096
+        Non-dominated computed schemes: 551
+        Dominated computed schemes: 545
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 546
+        Non-dominated computed non-adjacent-freq schemes: 1
+        Non-dominated ideal schemes: 552
+        Dominated ideal schemes: 544
+        Number of success: 551
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 545
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 9.009104490280151
+        ILP solved: 896
+        Total number of schemes: 1096
+        Non-dominated computed schemes: 548
+        Dominated computed schemes: 548
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 543
+        Non-dominated computed non-adjacent-freq schemes: 1
+        Non-dominated ideal schemes: 552
+        Dominated ideal schemes: 544
+        Number of success: 548
+        Number of misses: 3
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 545
+        Ratio: 0.24894351189252503
+    ----- random -----
+        Analysis time: 8.983169794082642
+        ILP solved: 899
+        Total number of schemes: 1096
+        Non-dominated computed schemes: 548
+        Dominated computed schemes: 548
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 543
+        Non-dominated computed non-adjacent-freq schemes: 1
+        Non-dominated ideal schemes: 552
+        Dominated ideal schemes: 544
+        Number of success: 548
+        Number of misses: 3
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 545
+        Ratio: 0.24894351189252503
+    ----- size_large_to_small -----
+        Analysis time: 8.557031631469727
+        ILP solved: 854
+        Total number of schemes: 1096
+        Non-dominated computed schemes: 551
+        Dominated computed schemes: 545
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 546
+        Non-dominated computed non-adjacent-freq schemes: 1
+        Non-dominated ideal schemes: 552
+        Dominated ideal schemes: 544
+        Number of success: 551
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 545
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 8.988521814346313
+        ILP solved: 905
+        Total number of schemes: 1096
+        Non-dominated computed schemes: 548
+        Dominated computed schemes: 548
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 543
+        Non-dominated computed non-adjacent-freq schemes: 1
+        Non-dominated ideal schemes: 552
+        Dominated ideal schemes: 544
+        Number of success: 548
+        Number of misses: 3
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 545
+        Ratio: 0.24894351189252503
+    ----- unified -----
+        Total number of schemes: 1096
+        Non-dominated computed schemes: 551
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 545
+        Non-dominated computed adjacent-freq schemes: 546
+        Non-dominated computed non-adjacent-freq schemes: 1
+        Non-dominated ideal schemes: 552
+        Dominated ideal schemes: 544
+        Ratio: 0.0
+
+[flasher4]
+    Number of nodes: 243
+    Number of paths: 35184372088832
+    p_crit (clock cycles): 949.0
+    nb(p_crit): 88
+    ----- exe -----
+        Analysis time: 16.546834230422974
+        ILP solved: 1624
+        Total number of schemes: 1048
+        Non-dominated computed schemes: 535
+        Dominated computed schemes: 513
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 521
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 536
+        Dominated ideal schemes: 512
+        Number of success: 535
+        Number of misses: 1
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 512
+        Ratio: 0.32160078428777444
+    ----- exe_rev -----
+        Analysis time: 17.896154165267944
+        ILP solved: 1758
+        Total number of schemes: 1048
+        Non-dominated computed schemes: 534
+        Dominated computed schemes: 514
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 520
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 536
+        Dominated ideal schemes: 512
+        Number of success: 533
+        Number of misses: 3
+        Number of missed but non-dominated: 1
+        Number of skips (dominated even if a complete scheme is found): 512
+        Ratio: 0.20534549136258795
+    ----- random -----
+        Analysis time: 17.252421617507935
+        ILP solved: 1653
+        Total number of schemes: 1048
+        Non-dominated computed schemes: 535
+        Dominated computed schemes: 513
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 521
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 536
+        Dominated ideal schemes: 512
+        Number of success: 533
+        Number of misses: 4
+        Number of missed but non-dominated: 2
+        Number of skips (dominated even if a complete scheme is found): 511
+        Ratio: 0.4082411597480701
+    ----- size_large_to_small -----
+        Analysis time: 17.09094786643982
+        ILP solved: 1643
+        Total number of schemes: 1048
+        Non-dominated computed schemes: 535
+        Dominated computed schemes: 513
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 521
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 536
+        Dominated ideal schemes: 512
+        Number of success: 533
+        Number of misses: 3
+        Number of missed but non-dominated: 2
+        Number of skips (dominated even if a complete scheme is found): 512
+        Ratio: 0.6453868160818393
+    ----- size_small_to_large -----
+        Analysis time: 18.540928840637207
+        ILP solved: 1831
+        Total number of schemes: 1048
+        Non-dominated computed schemes: 530
+        Dominated computed schemes: 518
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 516
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 536
+        Dominated ideal schemes: 512
+        Number of success: 514
+        Number of misses: 24
+        Number of missed but non-dominated: 16
+        Number of skips (dominated even if a complete scheme is found): 510
+        Ratio: 2.9052291953113696
+    ----- unified -----
+        Total number of schemes: 1048
+        Non-dominated computed schemes: 557
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 491
+        Non-dominated computed adjacent-freq schemes: 543
+        Non-dominated computed non-adjacent-freq schemes: 10
+        Non-dominated ideal schemes: 536
+        Dominated ideal schemes: 512
+        Ratio: -6.68316165570502e-14
+
+[synchronizer]
+    Number of nodes: 114
+    Number of paths: 8192
+    p_crit (clock cycles): 517.0
+    nb(p_crit): 39
+    ----- exe -----
+        Analysis time: 2.8741390705108643
+        ILP solved: 294
+        Total number of schemes: 460
+        Non-dominated computed schemes: 235
+        Dominated computed schemes: 225
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 228
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 235
+        Dominated ideal schemes: 225
+        Number of success: 235
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 225
+        Ratio: 0.0
+    ----- exe_rev -----
+        Analysis time: 3.310737371444702
+        ILP solved: 345
+        Total number of schemes: 460
+        Non-dominated computed schemes: 235
+        Dominated computed schemes: 225
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 228
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 235
+        Dominated ideal schemes: 225
+        Number of success: 235
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 225
+        Ratio: 0.0
+    ----- random -----
+        Analysis time: 2.963862419128418
+        ILP solved: 310
+        Total number of schemes: 460
+        Non-dominated computed schemes: 235
+        Dominated computed schemes: 225
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 228
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 235
+        Dominated ideal schemes: 225
+        Number of success: 235
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 225
+        Ratio: 0.0
+    ----- size_large_to_small -----
+        Analysis time: 2.903785228729248
+        ILP solved: 297
+        Total number of schemes: 460
+        Non-dominated computed schemes: 235
+        Dominated computed schemes: 225
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 228
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 235
+        Dominated ideal schemes: 225
+        Number of success: 235
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 225
+        Ratio: 0.0
+    ----- size_small_to_large -----
+        Analysis time: 3.247936964035034
+        ILP solved: 340
+        Total number of schemes: 460
+        Non-dominated computed schemes: 235
+        Dominated computed schemes: 225
+        Non-dominated single-freq schemes: 4
+        Non-dominated computed adjacent-freq schemes: 228
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 235
+        Dominated ideal schemes: 225
+        Number of success: 235
+        Number of misses: 0
+        Number of missed but non-dominated: 0
+        Number of skips (dominated even if a complete scheme is found): 225
+        Ratio: 0.0
+    ----- unified -----
+        Total number of schemes: 460
+        Non-dominated computed schemes: 235
+        Non-dominated single-freq schemes: 4
+        Dominated computed schemes: 225
+        Non-dominated computed adjacent-freq schemes: 228
+        Non-dominated computed non-adjacent-freq schemes: 3
+        Non-dominated ideal schemes: 235
+        Dominated ideal schemes: 225
+        Ratio: 0.0
+
